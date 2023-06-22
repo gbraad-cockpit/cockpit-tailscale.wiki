@@ -1,0 +1,32 @@
+### Installation
+
+Copy contents to `/usr/share/cockpit/tailscale` or `~/.local/share/cockpit/tailscale`
+
+For example on an instance of [spotsnel/tailscale-systemd](https://github.com/spotsnel/tailscale-systemd):
+```
+$ tailscale ssh podmandesktop / podman exec -it tailscale-system bash
+# dnf install -y cockpit passwd
+# systemctl enable --now cockpit.socket
+# curl -L https://github.com/spotsnel/cockpit-tailscale/releases/download/v0.0.1/cockpit-tailscale-v0.0.1.tar.gz -o dist.tar.gz
+# tar zxvf dist.tar.gz 
+# mkdir /usr/local/share/cockpit
+# mv dist /usr/local/share/cockpit/tailscale
+# passwd root
+# tailscale up --ssh
+```
+Now you can access the remote cockpit from another host by 'add new host'.
+Note: remote hosts get authenticated over SSH. If you have conflicts, like on WSL, you can serve on `localhost` instead.
+
+`/etc/systemd/system/cockpit.socket.d/listen.conf`
+```
+[Socket]
+ListenStream=
+ListenStream=127.0.0.1:9090
+FreeBind=yes
+```
+
+```
+# tailscale serve tcp:9090 tcp://localhost:9090
+# systemctl daemon-reload
+# systemctl restart cockpit.socket
+```
