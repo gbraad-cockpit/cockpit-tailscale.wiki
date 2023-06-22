@@ -1,8 +1,6 @@
-### Installation
-
 Copy contents to `/usr/share/cockpit/tailscale` or `~/.local/share/cockpit/tailscale`
 
-For example on an instance of [spotsnel/tailscale-systemd](https://github.com/spotsnel/tailscale-systemd):
+For example, on an instance of [spotsnel/tailscale-systemd](https://github.com/spotsnel/tailscale-systemd):
 ```
 $ tailscale ssh podmandesktop / podman exec -it tailscale-system bash
 # dnf install -y cockpit passwd
