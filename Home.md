@@ -1,3 +1,3 @@
 Welcome to the cockpit-tailscale wiki!
 
-[Development Installation](./Installation)
+[Development Installation](./Development Installation)
