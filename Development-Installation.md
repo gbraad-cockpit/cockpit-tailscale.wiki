@@ -1,4 +1,28 @@
-Copy contents to `/usr/share/cockpit/tailscale` or `~/.local/share/cockpit/tailscale`
+
+### Preparation
+
+Use the following for a quick setup:
+  * https://gitpod.io/#https://github.com/gbraad-devenv/fedora
+  * https://gitpod.io/#https://github.com/gbraad-devenv/almalinux
+
+Install the following packages to develop abd build:
+```
+$ sudo dnf install -9 make npm rpm-build
+```
+
+
+### Build
+To perform a development build:
+```
+$ npx webpack --mode development
+````
+
+To perform a production build:
+```
+$ make
+```
+
+After the build, copy contents to `/usr/share/cockpit/tailscale` or `~/.local/share/cockpit/tailscale`
 
 For example, on an instance of [spotsnel/tailscale-systemd](https://github.com/spotsnel/tailscale-systemd):
 ```
