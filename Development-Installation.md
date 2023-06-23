@@ -7,7 +7,7 @@ $ tailscale ssh podmandesktop / podman exec -it tailscale-system bash
 # systemctl enable --now cockpit.socket
 # curl -L https://github.com/spotsnel/cockpit-tailscale/releases/download/v0.0.1/cockpit-tailscale-v0.0.1.tar.gz -o dist.tar.gz
 # tar zxvf dist.tar.gz 
-# mkdir /usr/local/share/cockpit
+# mkdir /usr/local/share/cockpit   # /usr/share/cockpit, or ~/.local/share/cockpit
 # mv dist /usr/local/share/cockpit/tailscale
 # passwd root
 # tailscale up --ssh
