@@ -5,7 +5,7 @@ Use the following for a quick setup:
   * https://gitpod.io/#https://github.com/gbraad-devenv/fedora
   * https://gitpod.io/#https://github.com/gbraad-devenv/almalinux
 
-Install the following packages to develop abd build:
+Install the following packages to develop and build:
 ```
 $ sudo dnf install -9 make npm rpm-build
 ```
