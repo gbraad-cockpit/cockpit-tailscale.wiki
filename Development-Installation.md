@@ -2,8 +2,10 @@
 ### Preparation
 
 Use the following for a quick setup:
-  * https://gitpod.io/#https://github.com/gbraad-devenv/fedora
-  * https://gitpod.io/#https://github.com/gbraad-devenv/almalinux
+  * https://github.com/gbraad-devenv/fedora
+  * https://github.com/gbraad-devenv/almalinux
+
+you can either use a local `devsys`/`almsys`, or remote Gitpod setup.
 
 Install the following packages to develop and build:
 ```
