@@ -7,7 +7,7 @@ Use the following for a quick setup:
 
 Install the following packages to develop and build:
 ```
-$ sudo dnf install -y make npm rpm-build
+$ sudo dnf install -y make npm rpm-build gettext libappstream-glib
 ```
 
 
